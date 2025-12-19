@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Caja superior izquierda */
+.box-top {
+  width: 380px;
+  border: 2px dashed orange;
+  padding: 10px;
+  font-size: 12px;
+  color: green;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+/* Caja central derecha */
+.box-right {
+  width: 450px;
+  border: 2px solid blue;
+  padding: 15px;
+  font-size: 13px;
+  position: absolute;
+  top: 120px;
+  right: 50px;
+}
+
+/* Caja inferior izquierda */
+.box-bottom {
+  width: 420px;
+  border: 2px solid black;
+  padding: 12px;
+  font-size: 12px;
+  position: absolute;
+  bottom: 40px;
+  left: 20px;
+  background: #f8f8f8;
+}
